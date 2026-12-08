@@ -47,6 +47,8 @@
 
 /* ---------- Grundlagen ---------- */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+/* Kein Zoom per Doppeltipp (wie in nativen Apps); Pinch-Zoom bleibt möglich */
+* { touch-action: manipulation; }
 html, body {
   margin: 0; background: var(--bg); color: var(--label); overscroll-behavior: none;
   font: 17px/1.29 var(--font); letter-spacing: -0.022em;

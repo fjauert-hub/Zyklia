@@ -3,7 +3,7 @@
 const $ = s => document.querySelector(s);
 const ic = n => Icons.svg(n);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const VERSION = 'Zyklia v1';
+const VERSION = 'Zyklia v2';
 
 const UI = { tab: 'today', month: null, day: null, setup: null, lastTab: null };
 try { const t = localStorage.getItem('zy.ui.tab'); if (['today', 'cal', 'hist', 'more'].includes(t)) UI.tab = t; } catch (e) { /* privat */ }

@@ -1,4 +1,4 @@
-const CACHE = 'zyklia-v1';
+const CACHE = 'zyklia-v2';
 const FILES = ['./', 'index.html', 'style.css', 'icons.js', 'engine.js', 'sync.js', 'app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
